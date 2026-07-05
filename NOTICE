@@ -1,0 +1,7 @@
+Candor Bot
+Copyright 2026 Nodexis Labs LLC
+
+Licensed under the Apache License, Version 2.0 (see the LICENSE file).
+
+The Constellation analytics module (candorbot/constellation.py), when present, is a
+separate work distributed under its own terms and is not covered by this license.

@@ -1,0 +1,24 @@
+# Public rulebook. Every moderation action cites exactly one of these rules by id.
+# This file is SAFE TO PUBLISH — it is what your community (and the transparency
+# page) sees. Edit the text to your server's actual rules.
+#
+# `applies_to` links a rule to what triggers it:
+#   mod_tier1  — a tier-1 (hard) banned term
+#   mod_tier2  — a tier-2 (borderline) banned term
+#   stream     — a term spelled out across several messages (evasion)
+#   (candor categories will be added when candor is enabled)
+# Each detection category should map to exactly one rule.
+
+[[rule]]
+id = "R1"
+title = "Hate speech — severe"
+text = "Slurs and dehumanizing terms targeting a protected group are removed immediately and the author is timed out. No warning."
+severity = "severe"
+applies_to = ["mod_tier1", "stream"]
+
+[[rule]]
+id = "R2"
+title = "Hate speech — borderline / coded"
+text = "Borderline or coded uses of flagged terms are removed and reviewed by a moderator. Context can change the call."
+severity = "moderate"
+applies_to = ["mod_tier2"]

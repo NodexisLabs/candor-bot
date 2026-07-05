@@ -1,0 +1,5 @@
+# Tier 2 — borderline / contextual terms (lighter timeout, or flag-only if
+# moderation.tier2_flag_only = true). One canonical term per line, lowercase.
+#
+# PLACEHOLDERS only — supply the real list in `tier2.local.txt` (gitignored).
+zzmildword1

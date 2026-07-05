@@ -1,0 +1,28 @@
+.env
+.env.*
+config.toml
+*.sqlite3
+*.sqlite3-journal
+__pycache__/
+*.pyc
+.pytest_cache/
+candorbot/wordlists/*.local.txt
+
+# Real corpora (research-use, non-redistributable) + working data
+calibration/corpora/
+calibration/data/
+
+# Tooling caches
+.deepeval/
+.deepeval-cache.json
+
+# Operator state
+changelog_history.jsonl
+
+# Local dogfood / scratch scripts
+dogfood_examen.py
+cleanup_frobnik.py
+
+# Constellation is a separate private plugin — dropped in locally, never tracked here
+candorbot/constellation.py
+tests/test_constellation.py

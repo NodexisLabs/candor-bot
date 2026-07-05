@@ -1,0 +1,50 @@
+# Copy to config.toml and fill in your real IDs.
+# Discord token is NOT here — set the DISCORD_TOKEN environment variable.
+
+[features]
+# Moderation is the whole bot: a slur/evasion filter that needs NO LLM and stores
+# no message content.
+moderation_enabled = true
+
+[guild]
+# Set to your server's id for INSTANT slash-command sync (guild-scoped). Left at 0,
+# commands sync globally and can take up to an hour to appear. 0 also = allow any guild.
+guild_id = 0
+
+# [channels], [roles], [moderation] below are INSTANCE DEFAULTS — used for a server
+# until its admins set their own with /setup and /config (stored per-guild in the DB).
+[channels]
+# Channel where moderation actions are logged (mod-only).
+mod_log = 0
+# Channel where candor ESCALATE cases are queued for human review.
+escalations = 0
+# The ranked-debates channel: reserved for future use.
+ranked_debates = 0
+
+[roles]
+# Members with this role are treated as moderators.
+moderator = 0
+
+[moderation]
+# Timeout (Discord communication-disable) duration in seconds, per severity tier.
+# Current policy is flat delete+timeout, but tiers are kept for future tuning.
+timeout_seconds_tier1 = 86400   # 24h  — hard slurs
+timeout_seconds_tier2 = 3600    # 1h   — borderline / contextual
+delete_on_match = true
+# Default true: tier-2 (the broad public bad-words list) is FLAGGED for mods, not
+# auto-actioned — so a generic list never wrongly mutes. Hard slurs go in tier-1
+# and auto delete + timeout. A server can flip this with /config flag_only:false.
+tier2_flag_only = true
+
+[storage]
+db_path = "candorbot.sqlite3"
+
+[support]
+# Optional. A Discord webhook URL in YOUR support server that /bug reports get
+# posted to (instance-level — the bot owner's). Leave blank to disable /bug.
+# Create one: a channel → Edit Channel → Integrations → Webhooks → New Webhook.
+webhook_url = ""
+# Optional. Your Announcement channel's id. `python -m candorbot.changelog "..."`
+# posts there as the bot and publishes it to every following server. 0 disables it.
+# (The bot must be in that server with Send Messages permission in the channel.)
+announce_channel_id = 0

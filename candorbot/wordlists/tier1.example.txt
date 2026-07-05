@@ -1,0 +1,11 @@
+# Tier 1 — most severe (hard slurs). One canonical term per line, lowercase.
+# `#` starts a comment. The matcher de-obfuscates input before comparing, so you
+# only need the plain spelling here (not leet/spaced variants).
+#
+# This shipped file contains PLACEHOLDERS only. Supply the real list in
+# `tier1.local.txt` (gitignored) and point config/bot at it. Keeping real slurs
+# out of version control is deliberate.
+#
+# Example placeholder tokens (harmless, used so the bot loads + tests run):
+zzbadword1
+zzbadword2

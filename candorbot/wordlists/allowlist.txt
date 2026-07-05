@@ -1,0 +1,107 @@
+# Allowlist — innocent words whose collapsed form must never be flagged.
+# These defeat the "Scunthorpe problem": a banned substring sitting inside a
+# perfectly normal word. One word per line, lowercase. Safe to keep in git.
+scunthorpe
+assassin
+assassinate
+assess
+assassination
+class
+classic
+classify
+glass
+brass
+pass
+passage
+bass
+mass
+massachusetts
+analysis
+analyst
+canalysis
+cockpit
+shiitake
+matsushita
+penistone
+clitheroe
+lightwater
+therapist
+specialist
+buttress
+hancock
+babcock
+# ass-family
+assert
+assertion
+asset
+assemble
+assembly
+assign
+assignment
+assist
+assistant
+associate
+association
+assume
+assumption
+assure
+ambassador
+embarrass
+harass
+harassment
+crass
+amass
+surpass
+compass
+password
+classroom
+molasses
+grass
+morass
+trespass
+overpass
+underpass
+carcass
+# cock-family
+peacock
+shuttlecock
+woodcock
+gamecock
+stopcock
+weathercock
+hitchcock
+cocktail
+cockney
+cockroach
+cockatoo
+# anal / canal
+analog
+analogue
+analogy
+analyze
+analyse
+analytical
+canal
+banal
+# rape substring (grape / scrape / drape)
+grape
+grapefruit
+drape
+drapery
+scrape
+# shell / hell
+shell
+hello
+seashell
+bombshell
+eggshell
+nutshell
+hellenic
+othello
+# spic substring
+despicable
+spice
+spicy
+conspicuous
+auspicious
+suspicious
